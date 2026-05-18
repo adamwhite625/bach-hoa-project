@@ -70,7 +70,7 @@ const adminLogin = async (req, res) => {
 };
 
 const registerUser = async (req, res) => {
-  const { firstName, lastName, email, password } = req.body;
+  const { firstName, lastName, email, password, role } = req.body;
   try {
     const userExists = await User.findOne({ email });
     if (userExists) {
@@ -82,7 +82,7 @@ const registerUser = async (req, res) => {
       lastName,
       email,
       password,
-      role: "Customer", // Mặc định role là Customer
+      role: role && ["Admin", "Sales", "Warehouse"].includes(role) ? role : "Customer",
     });
 
     if (user) {

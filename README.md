@@ -6,6 +6,10 @@
 
 Nền tảng thương mại điện tử Bach Hoa với hệ thống quản trị admin, frontend web, mobile app, và chatbot AI.
 
+![Demo 1](demo1.jpg)
+![Demo 2](demo2.jpg)
+![Admin Admin](admin.jpg)
+
 ## 📋 Cấu trúc Project
 
 ```
